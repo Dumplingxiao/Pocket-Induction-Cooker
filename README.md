@@ -4,9 +4,9 @@
 
 > This is an English translation of the author's [original LCSC Open Source Hardware project](https://oshwhub.com/rt_tech/project_enezbrgc). Project and hardware design: **Jiaozi Electronics Studio / 饺子电子工作室**. See the [video demonstration](https://www.bilibili.com/video/BV1YJWd6gEKW/) and the [creator's Bilibili profile](https://space.bilibili.com/99266385).
 
-![The cooker fits in a jacket pocket; original project image](assets/pocket.webp)
+![English graphic: the pocket-sized induction cooker](assets/en/pocket-en.webp)
 
-The original image contains Chinese copy. Its translation, along with translations for the other photographs and diagrams, is in [Image text and diagram translations](IMAGE_TRANSLATIONS.md).
+English labels are embedded in the images below. The unedited originals and a text-only translation reference are also available in [Image text and diagram translations](IMAGE_TRANSLATIONS.md).
 
 ## Highlights
 
@@ -17,23 +17,25 @@ The original image contains Chinese copy. Its translation, along with translatio
 - **Modes:** boil then keep warm, temperature-controlled keep-warm, and drink reminders.
 - **Protection described by the original project:** overtemperature, overcurrent, undervoltage, dry-run/no-vessel protection, and an IPX2 splash-resistance design.
 
-![Original overview graphic; English copy in the companion translation](assets/features.webp)
+![English overview graphic showing the cooker's features](assets/en/features-en.webp)
 
 ## Use cases
+
+![English graphic comparing camping, dorm power limits, and bulky cookers](assets/en/use-cases-en.webp)
 
 ### Camping and outdoor cooking
 
 Use a compatible USB-C power bank or a suitable DC supply for tea, hot water, and small meals. The original project describes 300 W continuous outdoor heating using an XT30 supply and up to 450 W peak under the stated 30 V/15 A input condition. Check your power source, cables, cookware, and venue rules before use.
 
-![Camping scene from the original project](assets/camping.webp)
+![English camping graphic](assets/en/camping-en.webp)
 
 ### Small rooms and desks
 
 The compact footprint suits a limited work area. The project describes approximately 1 W granularity for power adjustment, useful for warming drinks and gently heating small portions. Always follow local electrical and fire rules, including any dormitory restrictions.
 
-![Original power-control graphic](assets/power-control.webp)
+![English power-control graphic](assets/en/power-control-en.webp)
 
-![Original desktop warming graphic](assets/desktop.webp)
+![English desktop warming graphic](assets/en/desktop-en.webp)
 
 ## Hardware architecture
 
@@ -45,15 +47,15 @@ The design uses three PCBs:
 | Key and display board | Touch keys, LCD, and key indicator LEDs. |
 | RGB ring board | 45 individually addressable LEDs, approximately 11 cm ring diameter, under the glass top. |
 
-![Original hardware block diagram](assets/hardware-block.webp)
+![English hardware block diagram](assets/en/hardware-block-en.webp)
 
-The labels and signal flow in this diagram are translated in [IMAGE_TRANSLATIONS.md](IMAGE_TRANSLATIONS.md#hardware-block-diagram).
+The labels and signal flow are also described in [IMAGE_TRANSLATIONS.md](IMAGE_TRANSLATIONS.md#hardware-block-diagram).
 
 ### Power distribution
 
 The USB-C PD sink controller negotiates the adapter's available supply. The XT30 input accepts 12–30 V DC. Two ideal-diode ORing paths feed the input bus; the auxiliary converters generate 12 V for the fan and gate driver, 5 V for the LCD backlight and LED board, and 3.3 V for control and sensing. The original description names **CH224A**, while the diagram labels the USB-C block **CH224K**; check the actual design before ordering parts.
 
-![Original power distribution diagram](assets/power-architecture.webp)
+![English power distribution diagram](assets/en/power-architecture-en.webp)
 
 ### Half-bridge resonant inverter
 
@@ -61,7 +63,7 @@ The half-bridge series-resonant topology covers the stated 0–450 W heating ran
 
 The external gate-bias capacitor and Zener arrangement produces approximately **−3 V off** and **+9 V on** gate drive, helping prevent unwanted turn-on through MOSFET gate-drain capacitance.
 
-![Original half-bridge schematic excerpt](assets/half-bridge.webp)
+![English half-bridge schematic excerpt](assets/en/half-bridge-en.webp)
 
 ### Resonant voltage and current phase
 
@@ -69,13 +71,13 @@ C57 and R29 form a differentiator of the resonant-capacitor voltage; the voltage
 
 An RCD detector also measures resonant output voltage. The described firmware limits resonant voltage as a backstop against excessive voltage when no suitable cookware is present.
 
-![Original resonant-voltage and phase-sensing schematic](assets/phase-sense.webp)
+![English resonant-voltage and phase-sensing schematic](assets/en/phase-sense-en.webp)
 
 ### Input-current sensing
 
 A low-side shunt and differential-amplifier circuit measures input current for power measurement, control, and adapter overload avoidance. The original schematic shows two 5 mΩ shunts in parallel and a GS8551 amplifier. Verify the circuit and calibration in the authoritative EDA design before building.
 
-![Original input-current sensing schematic](assets/current-sense.webp)
+![English input-current sensing schematic](assets/en/current-sense-en.webp)
 
 ## Technical specifications
 
@@ -140,7 +142,7 @@ These links point to the original author's examples. Check specifications, stock
 
 ## Image translations and source material
 
-The `assets/` folder retains the original page's project photographs and engineering diagrams, converted only to their actual **WebP** file extension. To preserve the product's appearance and the exact circuit traces, embedded Chinese labels remain visible in those original images; [IMAGE_TRANSLATIONS.md](IMAGE_TRANSLATIONS.md) gives their English text and technical legends. The reference-store screenshots are omitted; the supplier links and selections are documented above.
+The `assets/` folder retains the original page's project photographs and engineering diagrams, converted only to their actual **WebP** file extension. The `assets/en/` folder contains localized copies with English text placed over the Chinese captions. Product and circuit areas outside the caption masks use the original pixels; incidental text in photographed scenes or on the cooker's screen may remain Chinese. [IMAGE_TRANSLATIONS.md](IMAGE_TRANSLATIONS.md) provides text equivalents and technical legends. The reference-store screenshots are omitted; the supplier links and selections are documented above.
 
 For full design files, visit the [original EasyEDA project](https://oshwhub.com/rt_tech/project_enezbrgc). No firmware or manufacturing source files have been inferred or recreated here.
 
