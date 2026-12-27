@@ -1,6 +1,6 @@
 # English text for the original project images
 
-These translations document the **unaltered original images** in `assets/`. Their [English image counterparts](assets/en/) have the principal Chinese captions covered and replaced with English. Product and circuit pixels outside the text masks are preserved; incidental writing in photographed scenes and the cooker's screen may still appear in Chinese. This page provides a searchable bilingual reference and describes the diagrams for readers who cannot read the original labels.
+These translations document the **unaltered original images** in `assets/`. Their [English image counterparts](assets/en/) include six AI-assisted recreations of the lifestyle and feature graphics and five caption-localized engineering diagrams. The recreated photos can differ slightly from the actual product and setting; the original photos remain the appearance reference. This page provides a searchable bilingual reference and describes the diagrams for readers who cannot read the original labels.
 
 ## Feature overview
 
