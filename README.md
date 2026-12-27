@@ -6,7 +6,7 @@
 
 ![English graphic: the pocket-sized induction cooker](assets/en/pocket-en.webp)
 
-English labels are embedded in the images below. The unedited originals and a text-only translation reference are also available in [Image text and diagram translations](IMAGE_TRANSLATIONS.md).
+English labels are embedded in the images below. The unedited originals and a text-only translation reference are also available in [Image text and diagram translations](IMAGE_TRANSLATIONS.md). The six lifestyle and feature graphics are AI-assisted recreations of the author's source images; product and scene details may differ slightly.
 
 ## Highlights
 
@@ -142,7 +142,7 @@ These links point to the original author's examples. Check specifications, stock
 
 ## Image translations and source material
 
-The `assets/` folder retains the original page's project photographs and engineering diagrams, converted only to their actual **WebP** file extension. The `assets/en/` folder contains localized copies with English text placed over the Chinese captions. Product and circuit areas outside the caption masks use the original pixels; incidental text in photographed scenes or on the cooker's screen may remain Chinese. [IMAGE_TRANSLATIONS.md](IMAGE_TRANSLATIONS.md) provides text equivalents and technical legends. The reference-store screenshots are omitted; the supplier links and selections are documented above.
+The `assets/` folder retains the original page's project photographs and engineering diagrams, converted only to their actual **WebP** file extension. The `assets/en/` folder contains six AI-assisted recreations of the lifestyle and feature graphics with English typography, plus five caption-localized engineering diagrams. The recreated photographs may differ from the actual product and scene; use the original photographs for appearance details and the published EDA design for circuit details. [IMAGE_TRANSLATIONS.md](IMAGE_TRANSLATIONS.md) provides text equivalents and technical legends. The reference-store screenshots are omitted; the supplier links and selections are documented above.
 
 For full design files, visit the [original EasyEDA project](https://oshwhub.com/rt_tech/project_enezbrgc). No firmware or manufacturing source files have been inferred or recreated here.
 
