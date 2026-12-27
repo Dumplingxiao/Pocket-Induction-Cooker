@@ -1,6 +1,6 @@
 # English text for the original project images
 
-These translations accompany the **unaltered original images** in `assets/`. Electrical schematics retain their exact traces and part references. Promotional photographs retain their product appearance. This document translates the Chinese text that appears inside the images, and describes the diagrams in English for readers who cannot read the original labels.
+These translations document the **unaltered original images** in `assets/`. Their [English image counterparts](assets/en/) have the principal Chinese captions covered and replaced with English. Product and circuit pixels outside the text masks are preserved; incidental writing in photographed scenes and the cooker's screen may still appear in Chinese. This page provides a searchable bilingual reference and describes the diagrams for readers who cannot read the original labels.
 
 ## Feature overview
 
